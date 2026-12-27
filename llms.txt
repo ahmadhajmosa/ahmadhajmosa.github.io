@@ -1,0 +1,10 @@
+# Ahmad Haj Mosa
+> Articles on enterprise architecture, ontology and AI agents.
+
+- [What Is Enterprise Architecture? The Four Layers Explained](https://ahmadhajmosa.github.io/articles/what-is-enterprise-architecture/): Enterprise architecture explained in simple words: the four layers, as-is and to-be, and why a company needs a plan and not only good systems.
+- [Capability vs Process: What Is the Difference?](https://ahmadhajmosa.github.io/articles/capability-vs-process/): The difference between a business capability and a process, how impact analysis works, and what TOGAF, ArchiMate and Zachman are for.
+- [What Is an Ontology? One Word, Two Meanings](https://ahmadhajmosa.github.io/articles/what-is-an-ontology/): A simple explanation of ontology in AI and data: classes, instances, properties, relations and triples, with a customer example.
+- [Ontology vs Taxonomy vs Knowledge Graph](https://ahmadhajmosa.github.io/articles/ontology-vs-taxonomy-vs-knowledge-graph/): Glossary, taxonomy, ontology and knowledge graph compared, with inference, OWL and SHACL explained with simple examples.
+- [What Is Enterprise Ontology? The Two Meanings](https://ahmadhajmosa.github.io/articles/what-is-enterprise-ontology/): Enterprise ontology explained: the shared model of a company, and the promises between people from the DEMO method of Jan Dietz.
+- [Why AI Agents Need an Ontology and a Contract](https://ahmadhajmosa.github.io/articles/ontology-for-ai-agents/): What an AI agent needs before you give it a task: shared meaning, a goal, tools, limits, escalation and an owner.
+- [Enterprise Architecture and Ontology for AI Agents](https://ahmadhajmosa.github.io/articles/enterprise-architecture-for-ai-agents/): How to connect knowledge, AI agents and enterprise architecture with one shared core, and how to follow one change end to end.
